@@ -33,9 +33,9 @@ Participant #2's feedback was very detailed around how as currently configured, 
 
 #### Recommendations:
 
-[] Investigate the possibility of also offering COVID-Net analysis as an API that can be called from typical PACS viewing software, or developing a plug-in compatible with popular PACS viewing software suites to provide an experience more integrated with radiologists’ workflow.
-[] Conduct some perf testing to figure out why the COVID-Net analysis is taking so much longer than it used to previous to usability test deployment, to see if it can be sped up.
-[] Offer the ability to batch submit analysis for a list of studies to read.
+- Investigate the possibility of also offering COVID-Net analysis as an API that can be called from typical PACS viewing software, or developing a plug-in compatible with popular PACS viewing software suites to provide an experience more integrated with radiologists’ workflow.
+- Conduct some perf testing to figure out why the COVID-Net analysis is taking so much longer than it used to previous to usability test deployment, to see if it can be sped up.
+- Offer the ability to batch submit analysis for a list of studies to read.
 
 ## Create a New Analysis
 
@@ -49,9 +49,9 @@ I believe the issue here is that new users are presented with a list of past ana
 
 #### Recommendations:
 
-[] Swap the create new analysis and dashboard nav bar items so that create new analysis appears first.  
-[] Rename “Dashboard” to “Prediction History” or something similar.
-[] Load the create new analysis page first. Think of this as akin to when you open up your search engine of choice in a browser - in fact your browser may open to your search engine of choice by default. You get a simple search box and not a list of search history or results by default.
+- Swap the create new analysis and dashboard nav bar items so that create new analysis appears first.  
+- Rename “Dashboard” to “Prediction History” or something similar.
+- Load the create new analysis page first. Think of this as akin to when you open up your search engine of choice in a browser - in fact your browser may open to your search engine of choice by default. You get a simple search box and not a list of search history or results by default.
 
 ### 2. When looking up MRN on create new analysis screen, the list of studies on the left is not always in date order.
 
@@ -61,7 +61,7 @@ During Participant #3's test, when he created a new analysis with #DAI000927, th
 
 #### Recommendations:
 
-[] Always list studies in reverse chronological order when displaying MRN results here: most recent study on top down to least recent studies.
+- Always list studies in reverse chronological order when displaying MRN results here: most recent study on top down to least recent studies.
 
 ### 3. Clearer link between left panel and right panel on the patient lookup results on the create analysis screen.
 
@@ -69,7 +69,7 @@ It was unclear for some testers that as they selected studies in the left panel 
 
 #### Recommendations:
 
-[] Update according to mockup below, and implement grey background with white boxes as originally mocked up for this screen to better divide and frame content to lead the eye correctly to understand the relationship between the panels. This includes highlighting the currently-selected study on the left panel, and adding the study date above the study name in the right panel (see screenshot below.)
+- Update according to mockup below, and implement grey background with white boxes as originally mocked up for this screen to better divide and frame content to lead the eye correctly to understand the relationship between the panels. This includes highlighting the currently-selected study on the left panel, and adding the study date above the study name in the right panel (see screenshot below.)
 
 < image to be uploaded >
 
@@ -79,7 +79,7 @@ Participant #2 had a screen with a considerably low vertical resolution and her 
 
 #### Recommendations:
 
-[] Have the area where the create analysis button is in the upper right corner stay statically aligned with the top of the screen even when scrolling down, so the button is always visible.
+- Have the area where the create analysis button is in the upper right corner stay statically aligned with the top of the screen even when scrolling down, so the button is always visible.
 
 ### 5. On Participant #1's test, the selected series checkboxes went blank during image submittal
 
@@ -87,7 +87,7 @@ When submitting a new analysis, when she hit analyze, the checks inside the sele
 
 #### Recommendations:
 
-[] Investigate checkbox blanking issue, try to reproduce, and address so checkboxes do not blank out on submit but remain checked.
+- Investigate checkbox blanking issue, try to reproduce, and address so checkboxes do not blank out on submit but remain checked.
 
 ### 6. Search filter limited to MRN
 
@@ -95,7 +95,7 @@ Multiple testers commented they would prefer the ability to search by patient na
 
 #### Recommendations:
 
-[] Add ability to look up patient studies via patient name as an option instead of just MRN on the create analysis screen.
+- Add ability to look up patient studies via patient name as an option instead of just MRN on the create analysis screen.
 
 ## Understanding COVID-Net Predictions
 
@@ -113,7 +113,7 @@ Note that the current “past predictive analysis” list in the COVID-Net UI do
 
 #### Recommendations:
 
-[] If the suggestion is taken up to develop a plugin or API of some sort to enable COVID-Net analysis to be run and evaluated directly from the pre-existing PACS viewer software in use at hospitals, it should definitely hide the results from view and only display them on click to not “spoil” the reading for the radiologist.
+- If the suggestion is taken up to develop a plugin or API of some sort to enable COVID-Net analysis to be run and evaluated directly from the pre-existing PACS viewer software in use at hospitals, it should definitely hide the results from view and only display them on click to not “spoil” the reading for the radiologist.
 
 ## Viewing Past Analyses
 
@@ -123,7 +123,7 @@ Every user when trying to locate past predictive analyses for specific dates in 
 
 #### Recommendations:
 
-[] Add the ability to filter the past analyses list by date
+- Add the ability to filter the past analyses list by date
 
 ### 2. No partial search or fuzzy matching in MRN filter, caused confusion across tests
 
@@ -135,9 +135,9 @@ It seems the system only searches when typing stops and doesn’t do any partial
 
 #### Recommendations:
 
-[] Instead of blanking out the list of past analyses when user focuses on MRN search filter, have an empty list message that gives instruction on “Type the **entire** MRN number you are looking for and any matches will appear here. Partial MRN search is not possible.”
-[] Alternatively, do not remove any visible past analyses in the list when user is actively typing in the search filter box, instead grey out the background of items that do not match, highlight the ones that do (use same color codes as “processing” mode of list rows) and when user completes typing / hits enter hide the greyed out rows.
-[] Even better, implement partial string matching so if I type “DAI” in the search box with the current set of test data, all the past analyses with that string will appear.
+- Instead of blanking out the list of past analyses when user focuses on MRN search filter, have an empty list message that gives instruction on “Type the **entire** MRN number you are looking for and any matches will appear here. Partial MRN search is not possible.”
+- Alternatively, do not remove any visible past analyses in the list when user is actively typing in the search filter box, instead grey out the background of items that do not match, highlight the ones that do (use same color codes as “processing” mode of list rows) and when user completes typing / hits enter hide the greyed out rows.
+- Even better, implement partial string matching so if I type “DAI” in the search box with the current set of test data, all the past analyses with that string will appear.
 
 ### 3. Multiple listings for same analysis caused confusion for one tester
 
@@ -145,8 +145,8 @@ The system allows for the same exact selection of images to be submitted for ana
 
 #### Recommendations:
 
-[] If an analysis has already been submitted with the same image and model selection, instead of running the analysis, notify the user the analysis has already been run and link to the results.
-[] If the same analysis was run and the results appear in the list multiple times, hide the extra copies of it.
+- If an analysis has already been submitted with the same image and model selection, instead of running the analysis, notify the user the analysis has already been run and link to the results.
+- If the same analysis was run and the results appear in the list multiple times, hide the extra copies of it.
 
 ### 4. Patient name not listed in past analyses list row
 
@@ -156,7 +156,7 @@ From participant #1's test: “Querying by MRN question: her experience with PAC
 
 #### Recommendations:
 
-[] Display patient name in past analyses table, perhaps underneath the MRN number and rename the “Patient MRN” column label to “Patient”
+- Display patient name in past analyses table, perhaps underneath the MRN number and rename the “Patient MRN” column label to “Patient”
 
 ## Radiology Viewer
 
@@ -182,18 +182,18 @@ Recommendations involve a revision of how the controls work.
 
 #### Recommendations:
 
-[] Zoom controls:
-   [] Left click (hold) + drag
-[] Windowing controls:
-   [] Right click (hold) + drag
-   [] Shift + left click (hold) + drag [offer this for unibutton touchpad users]
-[] Pan controls:
-   [] Middle click / scroll wheel press (hold) + drag
-   [] Ctrl + left click (hold) + drag  [offer this for unibutton touchpad users]
-[] In addition to the above shortcuts, the toolbar across the top should be functional. Right now it just displays tooltips. It should override the controls above, so if I click the “pan” button, left click and drag will pan. If I then click the “zoom” button, left click and drag will zoom. If I then click the “brightness/contrast” button, left click and drag will change the windowing / brightness & contrast.
-[] A new button should be added to reset the review to the default view.
-[] The invert button should be next to the zoom, window, pan, and reset button in the center rather than aligned to the right. Multiple participants didn’t find it.
-[] The tooltip labels should be updated according to the new controls above.
+- Zoom controls:
+  - Left click (hold) + drag
+- Windowing controls:
+  - Right click (hold) + drag
+  - Shift + left click (hold) + drag [offer this for unibutton touchpad users]
+- Pan controls:
+  - Middle click / scroll wheel press (hold) + drag
+  - Ctrl + left click (hold) + drag  [offer this for unibutton touchpad users]
+- In addition to the above shortcuts, the toolbar across the top should be functional. Right now it just displays tooltips. It should override the controls above, so if I click the “pan” button, left click and drag will pan. If I then click the “zoom” button, left click and drag will zoom. If I then click the “brightness/contrast” button, left click and drag will change the windowing / brightness & contrast.
+- A new button should be added to reset the review to the default view.
+- The invert button should be next to the zoom, window, pan, and reset button in the center rather than aligned to the right. Multiple participants didn’t find it.
+- The tooltip labels should be updated according to the new controls above.
 
 ## Generating a PDF Report
 
@@ -219,8 +219,8 @@ Participant #2 raised concerns that the report as-is would not be helpful for a 
 
 #### Recommendations:
 
-[] Investigate potential to submit generated report into the main report generation workflow radiologists are using with PowerScribe. Will require further interviews / research with radiologists to identify tools / clients being used, and research around the tools to see if a plugin system / API format is support for external tools to submit data into radiological reports.
-[] Further development of this feature is probably not worth the investment unless a user population who would be able to make use of the output can be identified.
+- Investigate potential to submit generated report into the main report generation workflow radiologists are using with PowerScribe. Will require further interviews / research with radiologists to identify tools / clients being used, and research around the tools to see if a plugin system / API format is support for external tools to submit data into radiological reports.
+- Further development of this feature is probably not worth the investment unless a user population who would be able to make use of the output can be identified.
 
 # Raw Notes
 
@@ -325,7 +325,51 @@ Biggest issues are amount of time, not integrated into her current workflow. If 
 * Tester question: What is this PDF used for? This is for research? This is not a report that would go to a clinician, right? This would be useful for research I suppose, however, there are so many things missing in the report about everything else that is important. Such as the position of the lines and tubes, complicating factors in this COVID patient (plural effusions, complications of COVID, superimposed infection in throax, trauma, other findings on x-ray aside from COVID). For research purposes, if you’re just trying to analyze this - yeh, it’s useful.
 
 ## Participant #3
+* 20 July 2021
 
+### Overall Feedback
+Insightful info around 6:30: where do you typically get MRNs from? Usually on the electronic medical record. But usually he is looking at picture on PACS and PACS picture already has the MRN. Predominantly works off PACS - in PACS system there is a giant work queue, list of names and MRNs, just like an email queue. Queue of patients that need to be read from X-Rays. For this work reads oldest to newest. Not typical for him to look someone up by MRN, typical to hit that patient inside the queue. Only exception is if clinician calls, provides MRN, and asks for a re-read. (Has worked this way at the 3-4 hospitals he has worked at.)
+
+- Would like ability to search for patient name as well as MRN. 
+- The hospital he works at doesn’t use anything extra on top of this image viewing workflow / tools. They wouldn’t typically fire up a separate tool like COVID-Net outside of their usual PACS connected tools.
+
+### Task 1: Create a New Analysis (starts 02:22)
+- Right away pastes patient MRN into past predictive analyses filter search box instead of
+- Suggestion: study date should always been listed in date order newest to oldest
+- To create new analysis, opens up viewer for past analysis assuming running analysis is started from inside the scans
+- Likes to double-click date of patients study to be able to open it up
+- Confused because interpreted past predictive analysis list of PACS results rather than predictive analysis
+- Image selection for create analysis didn’t seem to cause confusion.
+
+### Task 2: Look Up Existing Analysis (starts 08:33)
+- No issue finding it (manually scans for dates)
+- No issue figuring out analysis results
+- “Once I understood this is a list of already-performed analyses, it makes more sense to me”
+
+### Task 3: Retrospective Analysis (starts 12:00)
+- Forgot about the create vs past analyses again, caught himself
+- Recommends create analysis as the default screen
+- For second patient in list of 3 for this task (DAI#000927), the list of studies were not in chronological order. He advised they should be in reverse chrono:
+
+<screenshot>
+
+- Commented on how the link between the selected study on the left and the series listing on the right is too loose, for studies that have the same # of series and same names it wasn’t clear as he selected different studies that his selections were changing anything:
+
+<screenshot>
+
+### Task 4: Image Viewer (starts 16:00)
+- No issue accessing via view button
+- No mouse, trackpad. Was able to zoom in and out (on a MacBook with Chrome.) 
+- Struggled with windowing. 
+- Here is how he expected windowing: right-click button and drag. Everyone does a little different. Some do two clicks and drag. Thought button was modal. Right click and drag is most common for window width.
+- “There is no such thing as an optimal number, no science to it, just do it until you see it” wrt figuring out what windowing level to set
+- Asked about on-screen slider - would be too weird. No applications they use work that way. Most places mouse command, click then right or left click. Usually gives window width and length as you move it… change the values as you change it. No radiologist cares about the numbers that much though.
+
+### Task 5: Generate PDF Report (36:30)
+- No issue locating PDF report button
+- Very rarely would he ever have to do a PDF download of an image, just always on PACS. They don’t have to generate reports like this.
+- Dictate a chest xray and a report…. That report automatically gets sent to clinician and sometimes get sent to other clinicians. Use a voice-dictated system… only use voice-dictation systems now. Special terminal…. Two vertical tall high-res monitors (not touch screens) for viewing, and horizontal monitor on left for dictation / report writing.
+- Uses dictaphone connected via USB for voice dictation. PowerScribe is the name of the software. The power mic starts dictating into a program called PowerScribe. PowerScribe is directly connected to the PACS station. Usually what happens… on his PACS viewer there is a dictate button right next to the image being viewed, and it will link his dictation to the study and save it out, creates a document that is sent to the clinician. Not embedded into the DICOM, exists in a separate space than the image. The PDF is basically his report, it’s just that instead of downloading as a PDF, it gets pushed automatically to who needs it. Often the clinicians don’t even see the images.
 
 ## Participant #4
 * 19 July 2021
