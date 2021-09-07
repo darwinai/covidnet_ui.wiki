@@ -57,7 +57,7 @@ I believe the issue here is that new users are presented with a list of past ana
 
 During Participant #3's test, when he created a new analysis with #DAI000927, the list of studies on the left were not in chronological order.
 
-< image to be uploaded >
+![screenshot](images/2021aug-uxtest-01.png)
 
 #### Recommendations:
 
@@ -71,7 +71,7 @@ It was unclear for some testers that as they selected studies in the left panel 
 
 - Update according to mockup below, and implement grey background with white boxes as originally mocked up for this screen to better divide and frame content to lead the eye correctly to understand the relationship between the panels. This includes highlighting the currently-selected study on the left panel, and adding the study date above the study name in the right panel (see screenshot below.)
 
-< image to be uploaded >
+![screenshot](images/2021aug-uxtest-02.png)
 
 ### 4. On lower-resolution screens, “create analysis” button in upper right corner of screen is not visible and can take a lot of scrolling to reach
 
@@ -351,11 +351,11 @@ Insightful info around 6:30: where do you typically get MRNs from? Usually on th
 - Recommends create analysis as the default screen
 - For second patient in list of 3 for this task (DAI#000927), the list of studies were not in chronological order. He advised they should be in reverse chrono:
 
-<screenshot>
+![screenshot](images/2021aug-uxtest-03.png)
 
 - Commented on how the link between the selected study on the left and the series listing on the right is too loose, for studies that have the same # of series and same names it wasn’t clear as he selected different studies that his selections were changing anything:
 
-<screenshot>
+![screenshot](images/2021aug-uxtest-04.png)
 
 ### Task 4: Image Viewer (starts 16:00)
 - No issue accessing via view button
